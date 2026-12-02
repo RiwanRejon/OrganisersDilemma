@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Organiser's Dilemma</title>
+  <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+
+  <div class="game-wrapper">
+
+    <!-- ── Stats ─────────────────────────────────────── -->
+    <div class="stats-panel">
+      <div id="stats-container"></div>
+    </div>
+
+
+  </div>
+
+  <!-- ── Game Over overlay ─────────────────────────── -->
+  <div class="overlay" id="overlay">
+    <div class="overlay-box">
+      <span class="go-icon">😞</span>
+      <h2>Game Over</h2>
+      <p>Your team's <strong>Morale</strong> has collapsed to zero.</p>
+      <button type="button" class="btn-restart" id="btn-restart">Try Again</button>
+    </div>
+  </div>
+
+<script src="./src/scripts.js"></script>
+</body>
+</html>
